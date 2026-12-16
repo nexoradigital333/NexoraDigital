@@ -1,0 +1,1300 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXORA DIGITAL | Aprender, Evoluir e Conquistar</title>
+  <meta name="description" content="NEXORA DIGITAL — Aprender, Evoluir e Conquistar. Desbloqueando a Primeira Venda, treinamentos de IA, planilhas inteligentes e kits digitais com até 50% de desconto e acesso imediato." />
+  <link rel="canonical" href="https://nexoradigital.com.br/" />
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NEXORA DIGITAL" />
+  <meta property="og:title" content="NEXORA DIGITAL | Aprender, Evoluir e Conquistar" />
+  <meta property="og:description" content="Produtos digitais de alta conversão, treinamentos de IA e o método Desbloqueando a Primeira Venda com acesso imediato." />
+  <meta property="og:url" content="https://nexoradigital.com.br/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NEXORA DIGITAL | Aprender, Evoluir e Conquistar" />
+  <meta name="twitter:description" content="Seu próximo nível começa aqui. Produtos digitais selecionados com acesso imediato." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            nexora: {
+              bg: '#070B14',
+              surface: '#0B1120',
+              card: '#111827',
+              cyan: '#06B6D4',
+              blue: '#3B82F6',
+              gold: '#F59E0B',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #070B14;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    /* Barra de rolagem personalizada */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070B14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #3B82F6, #06B6D4);
+      border-radius: 9999px;
+    }
+
+    /* Fundo técnico sutil */
+    .bg-nexora-grid {
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(59, 130, 246, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 85% 18%, rgba(6, 182, 212, 0.14) 0%, transparent 40%),
+        linear-gradient(rgba(6, 182, 212, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(6, 182, 212, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    .card-nexora {
+      background: linear-gradient(160deg, rgba(17, 24, 39, 0.92), rgba(11, 17, 32, 0.85));
+      border: 1px solid rgba(6, 182, 212, 0.2);
+      backdrop-filter: blur(12px);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    .card-nexora:hover {
+      transform: translateY(-5px);
+      border-color: rgba(6, 182, 212, 0.55);
+      box-shadow: 0 18px 40px -12px rgba(6, 182, 212, 0.25);
+    }
+
+    .card-flagship {
+      background: linear-gradient(155deg, rgba(17, 24, 39, 0.96), rgba(11, 17, 32, 0.92));
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      box-shadow: 0 20px 50px -12px rgba(245, 158, 11, 0.2), 0 0 30px rgba(6, 182, 212, 0.15);
+    }
+
+    .btn-primary-nexora {
+      background: linear-gradient(95deg, #3B82F6 0%, #06B6D4 100%);
+      transition: all 0.25s ease;
+    }
+    .btn-primary-nexora:hover {
+      filter: brightness(1.08);
+      box-shadow: 0 0 26px rgba(6, 182, 212, 0.5);
+      transform: translateY(-1px);
+    }
+
+    .text-gradient-cyan {
+      background: linear-gradient(90deg, #06B6D4 0%, #38BDF8 50%, #3B82F6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .animate-float {
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-nexora-grid min-h-screen flex flex-col font-sans antialiased selection:bg-nexora-cyan selection:text-nexora-bg">
+
+  <!-- FAIXA SUPERIOR DE OFERTA -->
+  <div class="bg-gradient-to-r from-blue-700 via-cyan-600 to-blue-700 text-white text-xs sm:text-sm font-semibold py-2.5 px-4 border-b border-cyan-300/25 relative z-50">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-center">
+      <span class="font-display tracking-wide uppercase">🔥 PREÇOS REDUZIDOS PELA METADE • LIBERAÇÃO IMEDIATA</span>
+      <span class="hidden md:inline text-cyan-200">|</span>
+      <div class="inline-flex items-center gap-1.5 bg-nexora-bg/70 px-3 py-0.5 rounded-full border border-cyan-300/35 text-cyan-200">
+        <span>OFERTA EXPIRA EM:</span>
+        <span id="countdown-timer" class="font-bold text-white tracking-wider">02:47:19</span>
+      </div>
+      <span class="hidden lg:inline text-xs bg-white/15 px-2.5 py-0.5 rounded-full">Cupom extra: <strong class="text-amber-300">NEXORA10</strong> (+10% OFF)</span>
+    </div>
+  </div>
+
+  <!-- HEADER FIXO -->
+  <header class="sticky top-0 z-40 bg-nexora-bg/90 backdrop-blur-xl border-b border-cyan-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3 sm:gap-5">
+      
+      <!-- Logo -->
+      <a href="https://nexoradigital.com.br/" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-nexora-surface border border-cyan-400/40 flex items-center justify-center shadow-[0_0_20px_rgba(6,182,212,0.28)] group-hover:scale-105 transition-transform">
+          <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="8" y1="10" x2="56" y2="54" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#06B6D4"/>
+                <stop offset="100%" stop-color="#3B82F6"/>
+              </linearGradient>
+            </defs>
+            <path d="M11 52V14C11 11.5 14 10.2 15.8 11.9L43 39V12L53 20V50C53 52.5 50 53.8 48.2 52.1L21 25V52L11 44V52Z" fill="url(#logoGrad)"/>
+            <path d="M11 14L21 25V52L11 44V14Z" fill="#06B6D4"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-wider text-white block leading-none">NEXORA</span>
+          <span class="text-[10px] sm:text-xs font-bold tracking-[0.32em] text-nexora-cyan block mt-1">DIGITAL</span>
+        </div>
+      </a>
+
+      <!-- Links de Navegação -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#destaque" class="hover:text-nexora-cyan transition-colors">Destaque Oficial</a>
+        <a href="#catalogo" class="hover:text-nexora-cyan transition-colors">Catálogo Digital</a>
+        <a href="#diferenciais" class="hover:text-nexora-cyan transition-colors">Diferenciais</a>
+      </nav>
+
+      <!-- Barra de Busca + Botão Carrinho -->
+      <div class="flex items-center gap-2.5 sm:gap-3 flex-1 max-w-md justify-end">
+        <div class="relative w-full max-w-[190px] sm:max-w-xs">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Buscar produto, IA, planilha..."
+            aria-label="Buscar produto"
+            class="w-full bg-nexora-surface border border-cyan-500/25 focus:border-nexora-cyan focus:ring-2 focus:ring-cyan-500/20 rounded-xl py-2.5 pl-9 pr-3 text-xs sm:text-sm text-white placeholder-slate-400 outline-none transition-all"
+          />
+          <svg class="w-4 h-4 text-nexora-cyan absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+
+        <button
+          onclick="toggleCart(true)"
+          aria-label="Abrir carrinho"
+          class="relative px-3.5 sm:px-4 py-2.5 rounded-xl bg-nexora-surface border border-cyan-500/35 hover:border-nexora-cyan text-white flex items-center gap-2 transition-all shrink-0 cursor-pointer"
+        >
+          <svg class="w-5 h-5 text-nexora-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          <span class="hidden sm:inline text-sm font-semibold">Carrinho</span>
+          <span id="cart-badge" class="bg-nexora-cyan text-nexora-bg font-display font-extrabold text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION + DESTAQUE OFICIAL -->
+  <section id="destaque" class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Texto Principal -->
+        <div class="lg:col-span-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-nexora-card border border-cyan-500/30 mb-6">
+            <span class="w-2 h-2 rounded-full bg-nexora-cyan animate-ping"></span>
+            <span class="text-xs font-bold tracking-[0.2em] text-cyan-300 uppercase">APRENDER • EVOLUIR • CONQUISTAR</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl leading-[1.12] tracking-tight text-white mb-5">
+            Conhecimento Prático e Produtos Digitais com <span class="text-gradient-cyan">Até 50% de Desconto</span>.
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+            Treinamentos diretos ao ponto, inteligência artificial, planilhas automatizadas e o método completo para você destravar sua primeira venda online hoje mesmo.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-9">
+            <a
+              href="https://pay.cakto.com.br/x4q49oj_1477184?sck=pagina-de-vendas"
+              target="_blank"
+              rel="noopener noreferrer"
+              onclick="return openCaktoCheckout(event)"
+              class="w-full sm:w-auto btn-primary-nexora text-nexora-bg font-display font-extrabold text-sm sm:text-base uppercase tracking-wide px-7 py-4 rounded-2xl flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <span>Comprar Agora na Cakto ⚡</span>
+            </a>
+            <a
+              href="#catalogo"
+              class="w-full sm:w-auto bg-nexora-card hover:bg-nexora-surface border border-cyan-500/30 hover:border-nexora-cyan text-white font-semibold text-sm sm:text-base px-7 py-4 rounded-2xl transition-all text-center"
+            >
+              Explorar Todos os 10 Produtos
+            </a>
+          </div>
+
+          <!-- Garantias -->
+          <div class="grid grid-cols-3 gap-3 pt-5 border-t border-cyan-500/15 text-left">
+            <div class="bg-nexora-surface/80 p-3 rounded-xl border border-cyan-500/15">
+              <p class="text-nexora-cyan font-bold text-xs sm:text-sm">⚡ Acesso Imediato</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Entrega automática após aprovação</p>
+            </div>
+            <div class="bg-nexora-surface/80 p-3 rounded-xl border border-cyan-500/15">
+              <p class="text-nexora-cyan font-bold text-xs sm:text-sm">🔒 Compra Segura</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Ambiente 100% criptografado</p>
+            </div>
+            <div class="bg-nexora-surface/80 p-3 rounded-xl border border-cyan-500/15">
+              <p class="text-amber-400 font-bold text-xs sm:text-sm">🛡️ 7 Dias Garantia</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Satisfação garantida ou reembolso</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Flagship #1 na Hero -->
+        <div class="lg:col-span-6">
+          <div class="card-flagship rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <span class="bg-gradient-to-r from-amber-400 to-amber-500 text-nexora-bg font-display font-extrabold text-xs px-3.5 py-1 rounded-full uppercase tracking-wider shadow">
+                OFERTA OFICIAL • CAKTO 🔓
+              </span>
+              <span class="text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/30 px-3 py-1 rounded-full">
+                ★ 5.0 (3.490 alunos)
+              </span>
+            </div>
+
+            <!-- Arte Vetorial Exclusiva com Cadeado Dourado -->
+            <div class="rounded-2xl bg-gradient-to-br from-[#070B14] via-[#0E1B36] to-[#132A54] border border-amber-400/30 p-4 mb-6 relative overflow-hidden">
+              <svg class="w-full h-44 sm:h-48 animate-float" viewBox="0 0 420 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="goldPadlock" x1="270" y1="45" x2="365" y2="145" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FDE047"/>
+                    <stop offset="50%" stop-color="#F59E0B"/>
+                    <stop offset="100%" stop-color="#B45309"/>
+                  </linearGradient>
+                  <linearGradient id="cyanTag" x1="34" y1="116" x2="205" y2="140" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#3B82F6"/>
+                    <stop offset="100%" stop-color="#06B6D4"/>
+                  </linearGradient>
+                </defs>
+                <!-- Brilhos de fundo -->
+                <circle cx="322" cy="88" r="72" fill="#F59E0B" fill-opacity="0.16"/>
+                <circle cx="95" cy="135" r="65" fill="#06B6D4" fill-opacity="0.14"/>
+
+                <!-- Capa Digital 3D -->
+                <rect x="20" y="18" width="222" height="138" rx="16" fill="#0B1120" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.5"/>
+                <text x="36" y="42" fill="#06B6D4" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.2">NEXORA DIGITAL</text>
+                <text x="36" y="61" fill="#FBBF24" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1">MÉTODO PRÁTICO: MARKETING DIGITAL</text>
+                <text x="36" y="83" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15.5" font-weight="800">DESBLOQUEANDO</text>
+                <text x="36" y="103" fill="#38BDF8" font-family="Plus Jakarta Sans, sans-serif" font-size="15.5" font-weight="800">A 1ª VENDA!</text>
+
+                <rect x="36" y="116" width="166" height="22" rx="11" fill="url(#cyanTag)"/>
+                <text x="52" y="130" fill="#070B14" font-family="Inter, sans-serif" font-size="9" font-weight="800">PASSO A PASSO • DO ZERO AO PIX</text>
+
+                <!-- Cadeado Dourado Aberto Brilhante -->
+                <g transform="translate(268, 22)">
+                  <path d="M26 52V32C26 16 38 5 54 5C69 5 80 15 81 29" stroke="#FDE047" stroke-width="8" stroke-linecap="round"/>
+                  <rect x="12" y="48" width="84" height="72" rx="16" fill="url(#goldPadlock)" stroke="#FEF08A" stroke-width="2"/>
+                  <circle cx="54" cy="78" r="8.5" fill="#070B14"/>
+                  <path d="M54 84V100" stroke="#070B14" stroke-width="6" stroke-linecap="round"/>
+                  <!-- Faíscas -->
+                  <circle cx="96" cy="24" r="3" fill="#FDE047"/>
+                  <circle cx="105" cy="40" r="2" fill="#06B6D4"/>
+                  <circle cx="10" cy="34" r="2.5" fill="#FDE047"/>
+                </g>
+              </svg>
+            </div>
+
+            <h2 class="font-display font-extrabold text-2xl text-white mb-2">
+              DESBLOQUEANDO A PRIMEIRA VENDA!
+            </h2>
+            <p class="text-slate-300 text-sm leading-relaxed mb-5">
+              O método prático para sair do zero absoluto, escolher ofertas campeãs, atrair clientes todos os dias e fechar vendas no WhatsApp e Direct — mesmo sem aparecer.
+            </p>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-amber-400/20">
+              <div>
+                <span class="text-xs text-slate-400 line-through block">De R$ 49,90</span>
+                <div class="flex items-baseline gap-2">
+                  <span class="font-display font-extrabold text-3xl text-nexora-cyan">R$ 19,90</span>
+                  <span class="text-xs text-emerald-400 font-bold">(-60% OFF)</span>
+                </div>
+                <span class="text-[11px] text-slate-400 block">Pagamento único • Acesso vitalício</span>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-2.5">
+                <button
+                  onclick="openProductModal(0)"
+                  class="px-4 py-3.5 rounded-xl bg-nexora-surface hover:bg-slate-800 border border-cyan-500/35 text-white font-semibold text-xs transition-all cursor-pointer"
+                >
+                  Ver Detalhes
+                </button>
+                <a
+                  href="https://pay.cakto.com.br/x4q49oj_1477184?sck=pagina-de-vendas"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onclick="return openCaktoCheckout(event)"
+                  class="btn-primary-nexora text-nexora-bg font-display font-extrabold text-xs uppercase tracking-wider px-6 py-3.5 rounded-xl cursor-pointer text-center flex items-center justify-center gap-1.5"
+                >
+                  <span>Comprar Agora na Cakto ⚡</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO COMPLETO (DESTAQUE OFICIAL + 9 PRODUTOS) -->
+  <section id="catalogo" class="py-16 sm:py-20 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-nexora-cyan text-xs font-bold uppercase tracking-widest block mb-2">VITRINE OFICIAL NEXORA DIGITAL</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+            Produtos Digitais <span class="text-gradient-cyan">Selecionados</span>
+          </h2>
+        </div>
+        <p class="text-slate-400 text-sm max-w-md">
+          Todos os produtos acima de R$ 30,00 tiveram seus valores reduzidos pela metade para tornar o seu aprendizado mais acessível.
+        </p>
+      </div>
+
+      <!-- Filtros por Categoria -->
+      <div id="category-filters" class="flex items-center gap-2.5 overflow-x-auto pb-4 mb-8">
+        <button data-cat="Todos" class="cat-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap transition-all cursor-pointer bg-nexora-cyan text-nexora-bg font-bold shadow-[0_0_20px_rgba(6,182,212,0.35)]">
+          Todos (10)
+        </button>
+        <button data-cat="Destaque Oficial" class="cat-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer bg-nexora-card border border-amber-400/40 text-amber-300 hover:border-amber-400">
+          🔓 Destaque Oficial
+        </button>
+        <button data-cat="Inteligência Artificial" class="cat-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer bg-nexora-card border border-cyan-500/20 text-slate-200 hover:border-nexora-cyan">
+          Inteligência Artificial
+        </button>
+        <button data-cat="Marketing & Vendas" class="cat-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer bg-nexora-card border border-cyan-500/20 text-slate-200 hover:border-nexora-cyan">
+          Marketing & Vendas
+        </button>
+        <button data-cat="Produtividade & Finanças" class="cat-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer bg-nexora-card border border-cyan-500/20 text-slate-200 hover:border-nexora-cyan">
+          Produtividade & Finanças
+        </button>
+      </div>
+
+      <!-- Grid de Produtos -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7"></div>
+
+      <!-- Mensagem de Busca Vazia -->
+      <div id="empty-state" class="hidden text-center py-16 card-nexora rounded-3xl">
+        <p class="font-display font-bold text-xl text-white mb-2">Nenhum produto encontrado</p>
+        <p class="text-slate-400 text-sm mb-6">Tente pesquisar por outro termo ou exiba todo o catálogo.</p>
+        <button onclick="resetFilters()" class="btn-primary-nexora text-nexora-bg font-bold text-sm px-6 py-3 rounded-xl cursor-pointer">
+          Mostrar Todos os Produtos
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais" class="py-16 border-t border-cyan-500/15 bg-nexora-surface/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-nexora-cyan text-xs font-bold uppercase tracking-widest">POR QUE ESCOLHER A NEXORA</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">
+          Aprender, Evoluir e Conquistar
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card-nexora rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-nexora-cyan text-xl mb-4">⚡</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Entrega Automática Imediata</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Assim que o pagamento é confirmado, você recebe o link de acesso diretamente no seu e-mail para começar na hora.
+          </p>
+        </div>
+
+        <div class="card-nexora rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-400/30 flex items-center justify-center text-blue-400 text-xl mb-4">🎯</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Conteúdo 100% Aplicável</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Materiais objetivos, planilhas prontas, templates e guias passo a passo feitos para gerar resultados reais sem enrolação.
+          </p>
+        </div>
+
+        <div class="card-nexora rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 text-xl mb-4">🛡️</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Garantia Incondicional</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Checkout criptografado com garantia total de 7 dias e suporte dedicado através do e-mail contato@nexoradigital.com.br.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-auto bg-[#04070D] border-t border-cyan-500/20 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-cyan-500/15">
+        <div>
+          <a href="https://nexoradigital.com.br/" class="inline-flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-nexora-surface border border-cyan-400/40 flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 64 64" fill="none">
+                <path d="M11 52V14C11 11.5 14 10.2 15.8 11.9L43 39V12L53 20V50C53 52.5 50 53.8 48.2 52.1L21 25V52L11 44V52Z" fill="#06B6D4"/>
+              </svg>
+            </div>
+            <div>
+              <span class="font-display font-extrabold text-lg tracking-wider text-white block leading-none">NEXORA</span>
+              <span class="text-[10px] font-bold tracking-[0.3em] text-nexora-cyan">DIGITAL</span>
+            </div>
+          </a>
+          <p class="text-slate-400 text-sm max-w-md">
+            Aprender, Evoluir e Conquistar. Produtos digitais de alta conversão e ferramentas práticas para acelerar seus resultados.
+          </p>
+        </div>
+
+        <div class="text-sm text-slate-300 space-y-1.5">
+          <p class="font-display font-bold text-white uppercase text-xs tracking-wider">Atendimento Oficial</p>
+          <p>Site: <a href="https://nexoradigital.com.br/" class="text-nexora-cyan hover:underline">nexoradigital.com.br</a></p>
+          <p>Suporte: <a href="mailto:contato@nexoradigital.com.br" class="text-nexora-cyan hover:underline">contato@nexoradigital.com.br</a></p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>© 2026 NEXORA DIGITAL (nexoradigital.com.br). Todos os direitos reservados.</p>
+        <p>Compra Segura • Acesso Imediato • Garantia de 7 Dias</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALHES DO PRODUTO -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="card-nexora border border-cyan-400/50 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeProductModal()" aria-label="Fechar detalhes" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-nexora-surface border border-cyan-500/30 text-slate-300 hover:text-white hover:border-nexora-cyan flex items-center justify-center cursor-pointer">
+        ✕
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- GAVETA DO CARRINHO -->
+  <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-nexora-surface border-l border-cyan-500/30 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    
+    <div class="p-5 border-b border-cyan-500/20 flex items-center justify-between bg-nexora-bg/80">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-nexora-cyan"></span>
+        <h3 id="drawer-title" class="font-display font-extrabold text-lg text-white">Seu Carrinho</h3>
+      </div>
+      <button onclick="toggleCart(false)" aria-label="Fechar carrinho" class="w-9 h-9 rounded-xl bg-nexora-card border border-cyan-500/30 text-slate-300 hover:text-white flex items-center justify-center cursor-pointer">
+        ✕
+      </button>
+    </div>
+
+    <!-- Lista de Itens -->
+    <div id="cart-step-items" class="flex-1 flex flex-col overflow-hidden">
+      <div id="cart-items-list" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <div id="cart-footer" class="p-5 bg-nexora-bg/90 border-t border-cyan-500/25 space-y-4">
+        <div>
+          <label for="coupon-input" class="text-xs font-semibold text-slate-300 block mb-1.5">
+            Cupom de desconto (Use <span class="text-nexora-cyan font-bold">NEXORA10</span> para +10% OFF):
+          </label>
+          <div class="flex gap-2">
+            <input
+              id="coupon-input"
+              type="text"
+              placeholder="NEXORA10"
+              class="flex-1 bg-nexora-card border border-cyan-500/30 focus:border-nexora-cyan rounded-xl px-3.5 py-2 text-sm text-white uppercase outline-none"
+            />
+            <button onclick="applyCoupon()" class="px-4 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 text-nexora-cyan font-bold text-xs uppercase cursor-pointer">
+              Aplicar
+            </button>
+          </div>
+          <p id="coupon-feedback" class="text-xs mt-1.5 hidden"></p>
+        </div>
+
+        <div class="space-y-1.5 text-sm pt-2 border-t border-cyan-500/15">
+          <div class="flex justify-between text-slate-400">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">R$ 0,00</span>
+          </div>
+          <div id="discount-row" class="hidden flex justify-between text-emerald-400 font-medium">
+            <span>Desconto (NEXORA10 - 10%)</span>
+            <span id="cart-discount">- R$ 0,00</span>
+          </div>
+          <div class="flex justify-between text-white font-display font-extrabold text-lg pt-1">
+            <span>Total</span>
+            <span id="cart-total" class="text-nexora-cyan">R$ 0,00</span>
+          </div>
+        </div>
+
+        <button onclick="proceedCheckout()" class="w-full btn-primary-nexora text-nexora-bg font-display font-extrabold text-sm uppercase tracking-wider py-4 rounded-xl cursor-pointer">
+          Finalizar Pedido Agora ⚡
+        </button>
+      </div>
+    </div>
+
+    <!-- Tela de Confirmação / Redirecionamento -->
+    <div id="cart-step-confirm" class="hidden flex-1 overflow-y-auto p-6 flex flex-col items-center justify-center text-center space-y-5">
+      <div class="w-16 h-16 rounded-full bg-emerald-500/20 border-2 border-emerald-400 flex items-center justify-center text-emerald-400 text-2xl">
+        ✓
+      </div>
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-nexora-cyan">PEDIDO PRONTO PARA LIBERAÇÃO</span>
+        <h4 class="font-display font-extrabold text-xl text-white mt-1">Resumo da Sua Seleção</h4>
+      </div>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        Seu pedido totalizou <strong id="confirm-total-text" class="text-nexora-cyan">R$ 0,00</strong>. Você também pode garantir agora mesmo o método oficial <strong>Desbloqueando a Primeira Venda!</strong> diretamente no checkout seguro da Cakto.
+      </p>
+      <a
+        href="https://pay.cakto.com.br/x4q49oj_1477184?sck=pagina-de-vendas"
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick="return openCaktoCheckout(event)"
+        class="w-full btn-primary-nexora text-nexora-bg font-display font-extrabold text-xs uppercase tracking-wider py-4 rounded-xl cursor-pointer block"
+      >
+        Ir para Checkout Oficial Cakto ⚡
+      </a>
+      <button onclick="resetCartDrawer()" class="w-full py-3 rounded-xl bg-nexora-card border border-cyan-500/30 text-slate-200 font-semibold text-xs cursor-pointer hover:border-nexora-cyan">
+        Voltar para a Loja
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- TOAST DE NOTIFICAÇÃO -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 bg-nexora-card border border-nexora-cyan text-white px-5 py-3.5 rounded-2xl shadow-xl text-xs sm:text-sm font-semibold max-w-[92vw] text-center">
+    <span class="w-2.5 h-2.5 rounded-full bg-nexora-cyan shrink-0"></span>
+    <span id="toast-message">Produto adicionado ao carrinho!</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. CHECKOUT OFICIAL CAKTO COM PRESERVAÇÃO DE PARÂMETROS UTM / SRC / XCOD
+    // =========================================================================
+    const CAKTO_BASE_URL = "https://pay.cakto.com.br/x4q49oj_1477184?sck=pagina-de-vendas";
+
+    function buildCaktoCheckoutUrl() {
+      try {
+        const destination = new URL(CAKTO_BASE_URL);
+        const incomingParams = new URLSearchParams(window.location.search);
+        incomingParams.forEach((value, key) => {
+          const lower = key.toLowerCase();
+          if (lower.startsWith("utm_") || lower === "src" || lower === "xcod") {
+            destination.searchParams.set(key, value);
+          }
+        });
+        return destination.toString();
+      } catch (err) {
+        return CAKTO_BASE_URL;
+      }
+    }
+
+    function openCaktoCheckout(event) {
+      if (event) event.preventDefault();
+      window.open(buildCaktoCheckoutUrl(), "_blank", "noopener,noreferrer");
+      return false;
+    }
+
+    // =========================================================================
+    // 2. CATÁLOGO OFICIAL (DESTAQUE CAKTO + 9 PRODUTOS COM PREÇOS ATUALIZADOS)
+    // =========================================================================
+    const PRODUCTS = [
+      {
+        id: 0,
+        title: "DESBLOQUEANDO A PRIMEIRA VENDA!",
+        category: "Destaque Oficial",
+        badge: "OFERTA OFICIAL • CAKTO 🔓",
+        badgeStyle: "from-amber-400 to-amber-500 text-nexora-bg",
+        rating: "5.0",
+        sales: "3.490 alunos",
+        oldPrice: 49.90,
+        price: 19.90,
+        shortDesc: "O guia prático e definitivo para sair do zero e realizar sua primeira venda na internet — mesmo sem aparecer e sem experiência prévia.",
+        highlights: [
+          "Escolha de Produtos Campeões: como selecionar ofertas com alta demanda e conversão imediata.",
+          "Estrutura de Vendas Rápida: do cadastro na plataforma até seu link ativo pronto para vender.",
+          "Atração de Clientes (Orgânico & Tráfego): estratégias validadas para atrair compradores todos os dias.",
+          "Scripts de Fechamento no WhatsApp e Direct: modelos prontos de abordagem e quebra de objeções."
+        ],
+        artType: "padlock",
+        caktoUrl: CAKTO_BASE_URL,
+        isFlagship: true
+      },
+      {
+        id: 1,
+        title: "Curso Dominando IA Generativa 2026",
+        category: "Inteligência Artificial",
+        badge: "50% OFF • VIRAL 🔥",
+        badgeStyle: "from-cyan-400 to-blue-500 text-nexora-bg",
+        rating: "4.9",
+        sales: "14.820 alunos",
+        oldPrice: 99.80,
+        price: 49.90,
+        shortDesc: "Domine engenharia de prompts, criação de assistentes inteligentes e automação de tarefas em minutos.",
+        highlights: [
+          "Engenharia de Prompts avançada para textos, códigos e análises.",
+          "Criação de fluxos e assistentes personalizados com IA.",
+          "Geração profissional de imagens e conteúdos em escala.",
+          "Bônus: Biblioteca com +500 prompts prontos para copiar e colar."
+        ],
+        artType: "ai"
+      },
+      {
+        id: 2,
+        title: "Planilha Mestre de Gestão Financeira 2026",
+        category: "Produtividade & Finanças",
+        badge: "PREÇO ACESSÍVEL",
+        badgeStyle: "from-blue-500 to-cyan-400 text-nexora-bg",
+        rating: "4.9",
+        sales: "11.340 vendas",
+        oldPrice: 39.90,
+        price: 19.90,
+        shortDesc: "Dashboard automático para controle financeiro pessoal e empresarial, metas e projeção de patrimônio.",
+        highlights: [
+          "Painel visual automático compatível com Excel e Google Planilhas.",
+          "Controle de entradas, saídas, cartões e reserva de emergência.",
+          "Simulador de metas financeiras e investimentos mensais.",
+          "Guia rápido de uso em menos de 5 minutos."
+        ],
+        artType: "finance"
+      },
+      {
+        id: 3,
+        title: "Máquina de Vendas Automáticas",
+        category: "Marketing & Vendas",
+        badge: "50% OFF • EM ALTA ⚡",
+        badgeStyle: "from-cyan-400 to-blue-500 text-nexora-bg",
+        rating: "4.8",
+        sales: "9.150 alunos",
+        oldPrice: 129.80,
+        price: 64.90,
+        shortDesc: "Estruture funis enxutos no Instagram e WhatsApp para vender produtos digitais todos os dias.",
+        highlights: [
+          "Arquitetura de ofertas irresistíveis de alta conversão.",
+          "Funil direto: do primeiro clique até o pagamento aprovado.",
+          "Roteiros de atendimento e recuperação de vendas perdidas.",
+          "Modelos validados de páginas e mensagens persuasivas."
+        ],
+        artType: "sales"
+      },
+      {
+        id: 4,
+        title: "Kit Produtividade Suprema Notion + IA",
+        category: "Produtividade & Finanças",
+        badge: "50% OFF • VIRAL 🔥",
+        badgeStyle: "from-blue-500 to-cyan-400 text-nexora-bg",
+        rating: "5.0",
+        sales: "8.920 vendas",
+        oldPrice: 49.80,
+        price: 24.90,
+        shortDesc: "Sistema completo de organização pessoal, projetos, hábitos e estudos integrado com prompts de IA.",
+        highlights: [
+          "Template Segundo Cérebro pronto para duplicar em 1 clique.",
+          "Gestor de projetos, metas trimestrais e rotina diária.",
+          "Rastreador visual de hábitos e produtividade.",
+          "Pacote de comandos de IA para acelerar planejamentos."
+        ],
+        artType: "notion"
+      },
+      {
+        id: 5,
+        title: "Treinamento Tráfego Pago Lucrativo",
+        category: "Marketing & Vendas",
+        badge: "50% OFF • MAIS VENDIDO",
+        badgeStyle: "from-cyan-400 to-blue-500 text-nexora-bg",
+        rating: "4.8",
+        sales: "6.410 alunos",
+        oldPrice: 149.80,
+        price: 74.90,
+        shortDesc: "Aprenda a criar, testar e escalar campanhas lucrativas no Meta Ads e TikTok Ads com baixo orçamento.",
+        highlights: [
+          "Configuração completa de Pixel, eventos e rastreamento.",
+          "Método de validação rápida de criativos e públicos.",
+          "Análise prática de métricas: CPA, CTR e ROAS.",
+          "Checklist de otimização diária e prevenção de bloqueios."
+        ],
+        artType: "traffic"
+      },
+      {
+        id: 6,
+        title: "Pack 500+ Criativos & Templates Virais",
+        category: "Marketing & Vendas",
+        badge: "PREÇO ACESSÍVEL",
+        badgeStyle: "from-blue-500 to-cyan-400 text-nexora-bg",
+        rating: "4.9",
+        sales: "12.500 vendas",
+        oldPrice: 39.90,
+        price: 19.90,
+        shortDesc: "Templates editáveis de alta conversão para Reels, Stories, Carrosséis e anúncios profissionais.",
+        highlights: [
+          "200 templates estratégicos para feed e carrosséis.",
+          "180 modelos de Stories focados em engajamento e vendas.",
+          "120 criativos validados para campanhas de tráfego.",
+          "100% editável no Canva gratuito pelo celular ou PC."
+        ],
+        artType: "creative"
+      },
+      {
+        id: 7,
+        title: "E-book Copywriting & Gatilhos Hipnóticos",
+        category: "Marketing & Vendas",
+        badge: "PREÇO ACESSÍVEL",
+        badgeStyle: "from-cyan-400 to-blue-500 text-nexora-bg",
+        rating: "4.9",
+        sales: "7.830 leitores",
+        oldPrice: 39.90,
+        price: 19.90,
+        shortDesc: "Domine a escrita persuasiva para páginas de vendas, anúncios, vídeos curtos e mensagens de conversão.",
+        highlights: [
+          "Estruturas comprovadas de copy para ofertas digitais.",
+          "Os 21 gatilhos mentais aplicados com exemplos reais.",
+          "Fórmulas de headlines magnéticas e chamadas para ação.",
+          "Guia de bolso para consultar antes de publicar qualquer oferta."
+        ],
+        artType: "book"
+      },
+      {
+        id: 8,
+        title: "Dashboard Power BI & Excel Executivo",
+        category: "Produtividade & Finanças",
+        badge: "50% OFF • DESTAQUE",
+        badgeStyle: "from-blue-500 to-cyan-400 text-nexora-bg",
+        rating: "4.9",
+        sales: "9.420 vendas",
+        oldPrice: 89.80,
+        price: 44.90,
+        shortDesc: "Acompanhe faturamento, ticket médio, ROI e metas mensais em painéis visuais dinâmicos.",
+        highlights: [
+          "Dashboards prontos para Power BI e Excel.",
+          "Indicadores automáticos de vendas, lucro e conversão.",
+          "Comparativo mensal e acompanhamento de metas.",
+          "Fácil importação de dados e personalização de cores."
+        ],
+        artType: "finance"
+      },
+      {
+        id: 9,
+        title: "Acelerador de Infoprodutos do Zero",
+        category: "Inteligência Artificial",
+        badge: "50% OFF • COMPLETO 🔥",
+        badgeStyle: "from-cyan-400 to-blue-500 text-nexora-bg",
+        rating: "4.9",
+        sales: "5.640 alunos",
+        oldPrice: 199.80,
+        price: 99.90,
+        shortDesc: "Crie, valide e lance seu próprio produto digital do zero com auxílio de IA e estrutura de checkout.",
+        highlights: [
+          "Descoberta de nichos lucrativos e validação de demanda.",
+          "Produção acelerada de e-books, guias e kits com IA.",
+          "Configuração de página de vendas, checkout e área de membros.",
+          "Plano prático de 30 dias para escalar suas vendas."
+        ],
+        artType: "ai"
+      }
+    ];
+
+    // =========================================================================
+    // 3. ARTE VETORIAL SVG PARA CADA PRODUTO
+    // =========================================================================
+    function renderProductSVG(type) {
+      const artworks = {
+        padlock: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="246" cy="68" r="54" fill="#F59E0B" fill-opacity="0.18"/>
+            <circle cx="78" cy="112" r="46" fill="#06B6D4" fill-opacity="0.16"/>
+            <rect x="24" y="20" width="166" height="100" rx="14" fill="#070B14" stroke="#06B6D4" stroke-width="1.6"/>
+            <text x="38" y="42" fill="#06B6D4" font-family="Inter, sans-serif" font-size="8" font-weight="700" letter-spacing="1.8">NEXORA DIGITAL</text>
+            <text x="38" y="62" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="800">DESBLOQUEANDO</text>
+            <text x="38" y="78" fill="#38BDF8" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="800">A 1ª VENDA!</text>
+            <rect x="38" y="90" width="96" height="15" rx="7.5" fill="#06B6D4"/>
+            <text x="48" y="100" fill="#070B14" font-family="Inter, sans-serif" font-size="7.5" font-weight="800">ACESSO IMEDIATO</text>
+            <g transform="translate(212, 24)">
+              <path d="M20 38V22C20 11 29 3 40 3C50 3 58 10 59 20" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+              <rect x="10" y="36" width="60" height="52" rx="12" fill="#F59E0B" stroke="#FEF08A" stroke-width="1.5"/>
+              <circle cx="40" cy="58" r="6" fill="#070B14"/>
+              <path d="M40 62V74" stroke="#070B14" stroke-width="4.5" stroke-linecap="round"/>
+            </g>
+          </svg>`,
+        ai: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <circle cx="160" cy="70" r="56" fill="#06B6D4" fill-opacity="0.14"/>
+            <rect x="92" y="22" width="136" height="96" rx="18" fill="#070B14" stroke="#06B6D4" stroke-width="1.8"/>
+            <circle cx="160" cy="70" r="26" stroke="#3B82F6" stroke-width="3" stroke-dasharray="6 4"/>
+            <path d="M148 70H172M160 58V82" stroke="#06B6D4" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M48 70H92M228 70H272" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 4"/>
+          </svg>`,
+        finance: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <rect x="44" y="20" width="232" height="100" rx="16" fill="#070B14" stroke="#06B6D4" stroke-opacity="0.45"/>
+            <rect x="74" y="76" width="24" height="28" rx="5" fill="#3B82F6"/>
+            <rect x="112" y="58" width="24" height="46" rx="5" fill="#0284C7"/>
+            <rect x="150" y="42" width="24" height="62" rx="5" fill="#06B6D4"/>
+            <path d="M192 84L216 60L232 70L254 40" stroke="#06B6D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>`,
+        sales: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <circle cx="160" cy="70" r="52" fill="#3B82F6" fill-opacity="0.18"/>
+            <path d="M160 24C182 42 190 70 184 96H136C130 70 138 42 160 24Z" fill="#070B14" stroke="#06B6D4" stroke-width="2.2"/>
+            <circle cx="160" cy="64" r="10" fill="#06B6D4"/>
+            <path d="M146 102L160 120L174 102" stroke="#06B6D4" stroke-width="3" stroke-linecap="round"/>
+          </svg>`,
+        notion: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <rect x="54" y="22" width="96" height="44" rx="10" fill="#070B14" stroke="#06B6D4" stroke-width="1.8"/>
+            <rect x="170" y="22" width="96" height="44" rx="10" fill="#070B14" stroke="#3B82F6" stroke-width="1.8"/>
+            <rect x="54" y="76" width="96" height="44" rx="10" fill="#070B14" stroke="#3B82F6" stroke-width="1.8"/>
+            <rect x="170" y="76" width="96" height="44" rx="10" fill="#070B14" stroke="#06B6D4" stroke-width="1.8"/>
+            <path d="M72 44H126M188 44H242M72 98H126M188 98H242" stroke="#06B6D4" stroke-width="3" stroke-linecap="round"/>
+          </svg>`,
+        traffic: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <circle cx="160" cy="70" r="46" fill="#070B14" stroke="#06B6D4" stroke-width="2"/>
+            <circle cx="160" cy="70" r="28" stroke="#3B82F6" stroke-width="2.5"/>
+            <circle cx="160" cy="70" r="10" fill="#06B6D4"/>
+            <path d="M160 14V32M160 108V126M104 70H122M198 70H216" stroke="#06B6D4" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>`,
+        creative: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <rect x="70" y="24" width="180" height="92" rx="16" fill="#070B14" stroke="#06B6D4" stroke-opacity="0.5"/>
+            <path d="M160 38L168 62L192 70L168 78L160 102L152 78L128 70L152 62L160 38Z" fill="#06B6D4"/>
+          </svg>`,
+        book: `
+          <svg class="w-full h-36" viewBox="0 0 320 140" fill="none">
+            <rect x="94" y="18" width="132" height="104" rx="14" fill="#070B14" stroke="#06B6D4" stroke-width="2"/>
+            <path d="M118 45H202M118 65H186M118 85H170" stroke="#06B6D4" stroke-width="3.2" stroke-linecap="round"/>
+            <rect x="118" y="98" width="56" height="10" rx="5" fill="#3B82F6"/>
+          </svg>`
+      };
+      return artworks[type] || artworks.ai;
+    }
+
+    // =========================================================================
+    // 4. ESTADO E RENDERIZAÇÃO DO CATÁLOGO
+    // =========================================================================
+    let cart = [];
+    let activeCategory = "Todos";
+    let searchQuery = "";
+    let couponActive = false;
+
+    function formatBRL(value) {
+      return "R$ " + value.toFixed(2).replace(".", ",");
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("products-grid");
+      const emptyState = document.getElementById("empty-state");
+      const query = searchQuery.toLowerCase().trim();
+
+      const filtered = PRODUCTS.filter(product => {
+        const matchCategory = activeCategory === "Todos" || product.category === activeCategory;
+        const matchSearch =
+          !query ||
+          product.title.toLowerCase().includes(query) ||
+          product.shortDesc.toLowerCase().includes(query) ||
+          product.category.toLowerCase().includes(query);
+        return matchCategory && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      grid.innerHTML = filtered.map(product => {
+        const discountPercent = Math.round(((product.oldPrice - product.price) / product.oldPrice) * 100);
+        const cardStyle = product.isFlagship ? "card-flagship" : "card-nexora";
+
+        return `
+          <article class="${cardStyle} rounded-3xl p-5 flex flex-col justify-between relative overflow-hidden group">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="bg-gradient-to-r ${product.badgeStyle} font-display font-extrabold text-[11px] px-3 py-1 rounded-full uppercase tracking-wider shadow">
+                  ${product.badge}
+                </span>
+                <span class="text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 px-2.5 py-0.5 rounded-full">
+                  -${discountPercent}% OFF
+                </span>
+              </div>
+
+              <div class="rounded-2xl bg-gradient-to-br from-[#070B14] via-[#0E1B36] to-[#11264D] border border-cyan-500/20 mb-4 overflow-hidden group-hover:border-nexora-cyan/50 transition-colors">
+                ${renderProductSVG(product.artType)}
+              </div>
+
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="text-nexora-cyan font-semibold">${product.category}</span>
+                <span class="text-slate-300"><span class="text-amber-400">★</span> <strong>${product.rating}</strong> (${product.sales})</span>
+              </div>
+
+              <h3 class="font-display font-extrabold text-lg text-white leading-snug mb-2 group-hover:text-nexora-cyan transition-colors">
+                ${product.title}
+              </h3>
+
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-5">
+                ${product.shortDesc}
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-cyan-500/15">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400 line-through block">De ${formatBRL(product.oldPrice)}</span>
+                  <span class="font-display font-extrabold text-2xl text-white">${formatBRL(product.price)}</span>
+                </div>
+                <span class="text-xs text-nexora-cyan font-medium">Acesso imediato</span>
+              </div>
+
+              ${product.caktoUrl ? `
+                <div class="space-y-2">
+                  <a
+                    href="${product.caktoUrl}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="return openCaktoCheckout(event)"
+                    class="w-full btn-primary-nexora py-3.5 px-4 rounded-xl text-nexora-bg font-display font-extrabold text-xs uppercase tracking-wide cursor-pointer flex items-center justify-center gap-1.5"
+                  >
+                    <span>Comprar Agora na Cakto ⚡</span>
+                  </a>
+                  <div class="grid grid-cols-2 gap-2">
+                    <button
+                      onclick="openProductModal(${product.id})"
+                      class="py-2.5 px-3 rounded-xl bg-nexora-surface hover:bg-slate-800 border border-cyan-500/30 text-white font-semibold text-xs transition-all cursor-pointer"
+                    >
+                      Ver Detalhes
+                    </button>
+                    <button
+                      onclick="addToCart(${product.id})"
+                      class="py-2.5 px-3 rounded-xl bg-nexora-surface hover:bg-slate-800 border border-cyan-500/30 text-nexora-cyan font-bold text-xs transition-all cursor-pointer"
+                    >
+                      + Carrinho
+                    </button>
+                  </div>
+                </div>
+              ` : `
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    onclick="openProductModal(${product.id})"
+                    class="py-3 px-3 rounded-xl bg-nexora-surface hover:bg-slate-800 border border-cyan-500/30 hover:border-nexora-cyan text-white font-semibold text-xs transition-all cursor-pointer"
+                  >
+                    Ver Detalhes
+                  </button>
+                  <button
+                    onclick="addToCart(${product.id})"
+                    class="btn-primary-nexora py-3 px-3 rounded-xl text-nexora-bg font-display font-extrabold text-xs uppercase tracking-wide cursor-pointer"
+                  >
+                    + Carrinho
+                  </button>
+                </div>
+              `}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 5. FILTROS E BUSCA
+    // =========================================================================
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn").forEach(item => {
+          item.classList.remove("bg-nexora-cyan", "text-nexora-bg", "font-bold", "shadow-[0_0_20px_rgba(6,182,212,0.35)]");
+          item.classList.add("bg-nexora-card", "text-slate-200");
+        });
+        btn.classList.remove("bg-nexora-card", "text-slate-200");
+        btn.classList.add("bg-nexora-cyan", "text-nexora-bg", "font-bold", "shadow-[0_0_20px_rgba(6,182,212,0.35)]");
+
+        activeCategory = btn.dataset.cat;
+        renderCatalog();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderCatalog();
+    });
+
+    function resetFilters() {
+      searchQuery = "";
+      document.getElementById("search-input").value = "";
+      document.querySelector('.cat-btn[data-cat="Todos"]').click();
+    }
+
+    // =========================================================================
+    // 6. MODAL DE DETALHES
+    // =========================================================================
+    function openProductModal(productId) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+
+      const modalBody = document.getElementById("modal-body");
+      modalBody.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="bg-gradient-to-r ${p.badgeStyle} font-display font-extrabold text-xs px-3 py-1 rounded-full uppercase">${p.badge}</span>
+          <span class="text-xs text-nexora-cyan font-semibold bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-full">${p.category}</span>
+        </div>
+
+        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">${p.title}</h3>
+        <div class="flex items-center gap-3 text-xs text-slate-300 mb-5">
+          <span><strong class="text-amber-400">★★★★★ ${p.rating}</strong> (${p.sales})</span>
+          <span>•</span>
+          <span class="text-emerald-400 font-semibold">⚡ Acesso Imediato</span>
+        </div>
+
+        <p class="text-slate-300 text-sm leading-relaxed mb-6">${p.shortDesc}</p>
+
+        <div class="bg-nexora-bg/85 border border-cyan-500/25 rounded-2xl p-5 mb-6">
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-nexora-cyan mb-3">O que você vai dominar neste material:</h4>
+          <ul class="space-y-2.5">
+            ${p.highlights.map(item => `
+              <li class="flex items-start gap-2.5 text-sm text-slate-200">
+                <span class="text-nexora-cyan font-bold mt-0.5">✓</span>
+                <span>${item}</span>
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-cyan-500/20">
+          <div>
+            <span class="text-xs text-slate-400 line-through block">De ${formatBRL(p.oldPrice)}</span>
+            <span class="font-display font-extrabold text-3xl text-nexora-cyan">${formatBRL(p.price)}</span>
+            <span class="text-xs text-slate-400 block">Garantia incondicional de 7 dias</span>
+          </div>
+
+          ${p.caktoUrl ? `
+            <div class="flex flex-col sm:flex-row gap-2.5 w-full sm:w-auto">
+              <button
+                onclick="addToCart(${p.id}); closeProductModal();"
+                class="w-full sm:w-auto bg-nexora-surface border border-cyan-500/35 hover:border-nexora-cyan text-white font-bold text-xs uppercase px-5 py-4 rounded-2xl cursor-pointer"
+              >
+                + Carrinho
+              </button>
+              <a
+                href="${p.caktoUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="return openCaktoCheckout(event)"
+                class="w-full sm:w-auto btn-primary-nexora text-nexora-bg font-display font-extrabold text-sm uppercase tracking-wider px-7 py-4 rounded-2xl cursor-pointer text-center"
+              >
+                Comprar Agora na Cakto ⚡
+              </a>
+            </div>
+          ` : `
+            <button
+              onclick="addToCart(${p.id}); closeProductModal(); toggleCart(true);"
+              class="w-full sm:w-auto btn-primary-nexora text-nexora-bg font-display font-extrabold text-sm uppercase tracking-wider px-7 py-4 rounded-2xl cursor-pointer"
+            >
+              Adicionar ao Carrinho ⚡
+            </button>
+          `}
+        </div>
+      `;
+
+      const modal = document.getElementById("product-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById("product-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // =========================================================================
+    // 7. CARRINHO DE COMPRAS & CUPOM NEXORA10
+    // =========================================================================
+    function addToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+        showToast(`Quantidade atualizada: ${existing.qty}x "${product.title}"`);
+      } else {
+        cart.push({ ...product, qty: 1 });
+        showToast(`"${product.title}" adicionado ao carrinho!`);
+      }
+      updateCartUI();
+    }
+
+    function changeQty(productId, delta) {
+      const item = cart.find(i => i.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== productId);
+      }
+      updateCartUI();
+    }
+
+    function removeFromCart(productId) {
+      cart = cart.filter(i => i.id !== productId);
+      updateCartUI();
+    }
+
+    function applyCoupon() {
+      const code = document.getElementById("coupon-input").value.trim().toUpperCase();
+      const feedback = document.getElementById("coupon-feedback");
+      feedback.classList.remove("hidden");
+
+      if (code === "NEXORA10") {
+        couponActive = true;
+        feedback.textContent = "✓ Cupom NEXORA10 aplicado! Desconto de 10% ativado.";
+        feedback.className = "text-xs mt-1.5 text-emerald-400 font-semibold";
+      } else {
+        couponActive = false;
+        feedback.textContent = "Cupom inválido. Digite NEXORA10 para obter 10% OFF.";
+        feedback.className = "text-xs mt-1.5 text-rose-400";
+      }
+      updateCartUI();
+    }
+
+    function getCartTotals() {
+      const subtotal = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+      const discount = couponActive ? subtotal * 0.1 : 0;
+      const total = subtotal - discount;
+      const count = cart.reduce((acc, item) => acc + item.qty, 0);
+      return { subtotal, discount, total, count };
+    }
+
+    function updateCartUI() {
+      const { subtotal, discount, total, count } = getCartTotals();
+      document.getElementById("cart-badge").textContent = count;
+
+      const listEl = document.getElementById("cart-items-list");
+      const footerEl = document.getElementById("cart-footer");
+
+      if (cart.length === 0) {
+        footerEl.classList.add("hidden");
+        listEl.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+            <p class="font-display font-bold text-white text-lg mb-1">Seu carrinho está vazio</p>
+            <p class="text-xs text-slate-400 mb-5">Escolha seus produtos digitais para aproveitar os preços promocionais.</p>
+            <button onclick="toggleCart(false)" class="btn-primary-nexora text-nexora-bg font-bold text-xs uppercase px-5 py-3 rounded-xl cursor-pointer">
+              Ver Catálogo
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      footerEl.classList.remove("hidden");
+      listEl.innerHTML = cart.map(item => `
+        <div class="card-nexora rounded-2xl p-3.5 flex items-center justify-between gap-3">
+          <div class="min-w-0 flex-1">
+            <span class="text-[10px] font-bold text-nexora-cyan uppercase">${item.category}</span>
+            <h4 class="font-bold text-sm text-white truncate">${item.title}</h4>
+            <div class="flex items-center gap-2 mt-0.5">
+              <span class="text-[11px] text-slate-400 line-through">${formatBRL(item.oldPrice)}</span>
+              <span class="font-display font-extrabold text-sm text-nexora-cyan">${formatBRL(item.price)}</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="changeQty(${item.id}, -1)" aria-label="Diminuir" class="w-7 h-7 rounded-lg bg-nexora-bg border border-cyan-500/30 text-white hover:border-nexora-cyan text-xs font-bold cursor-pointer">−</button>
+            <span class="w-6 text-center text-xs font-bold text-white">${item.qty}</span>
+            <button onclick="changeQty(${item.id}, 1)" aria-label="Aumentar" class="w-7 h-7 rounded-lg bg-nexora-bg border border-cyan-500/30 text-white hover:border-nexora-cyan text-xs font-bold cursor-pointer">+</button>
+            <button onclick="removeFromCart(${item.id})" aria-label="Remover" class="ml-1 w-7 h-7 rounded-lg bg-rose-500/15 hover:bg-rose-500/30 text-rose-300 flex items-center justify-center text-xs cursor-pointer">✕</button>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("cart-subtotal").textContent = formatBRL(subtotal);
+      document.getElementById("cart-total").textContent = formatBRL(total);
+
+      const discountRow = document.getElementById("discount-row");
+      if (couponActive && discount > 0) {
+        discountRow.classList.remove("hidden");
+        document.getElementById("cart-discount").textContent = "- " + formatBRL(discount);
+      } else {
+        discountRow.classList.add("hidden");
+      }
+    }
+
+    function toggleCart(open) {
+      const overlay = document.getElementById("cart-overlay");
+      const drawer = document.getElementById("cart-drawer");
+      if (open) {
+        overlay.classList.remove("hidden");
+        drawer.classList.remove("translate-x-full");
+      } else {
+        overlay.classList.add("hidden");
+        drawer.classList.add("translate-x-full");
+      }
+    }
+
+    function proceedCheckout() {
+      if (cart.length === 0) return;
+
+      const hasFlagship = cart.some(item => item.id === 0 || Boolean(item.caktoUrl));
+      if (hasFlagship) {
+        showToast("Abrindo checkout oficial da Cakto...");
+        openCaktoCheckout();
+        return;
+      }
+
+      const { total } = getCartTotals();
+      document.getElementById("confirm-total-text").textContent = formatBRL(total);
+      document.getElementById("drawer-title").textContent = "Finalização do Pedido";
+      document.getElementById("cart-step-items").classList.add("hidden");
+      document.getElementById("cart-step-confirm").classList.remove("hidden");
+    }
+
+    function resetCartDrawer() {
+      document.getElementById("cart-step-confirm").classList.add("hidden");
+      document.getElementById("cart-step-items").classList.remove("hidden");
+      document.getElementById("drawer-title").textContent = "Seu Carrinho";
+      toggleCart(false);
+    }
+
+    // =========================================================================
+    // 8. TOAST E CONTAGEM REGRESSIVA
+    // =========================================================================
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = message;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 3000);
+    }
+
+    function startCountdown() {
+      let seconds = 2 * 3600 + 47 * 60 + 19;
+      const el = document.getElementById("countdown-timer");
+      setInterval(() => {
+        if (seconds <= 0) seconds = 2 * 3600 + 47 * 60 + 19;
+        seconds--;
+        const h = String(Math.floor(seconds / 3600)).padStart(2, "0");
+        const m = String(Math.floor((seconds % 3600) / 60)).padStart(2, "0");
+        const s = String(seconds % 60).padStart(2, "0");
+        el.textContent = `${h}:${m}:${s}`;
+      }, 1000);
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderCatalog();
+      updateCartUI();
+      startCountdown();
+    });
+  </script>
+</body>
+</html>
+```
